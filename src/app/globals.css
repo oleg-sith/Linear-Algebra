@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #030712;
+  --foreground: #f9fafb;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ── Typography for topic content ── */
+@layer components {
+  .section-heading {
+    @apply text-xl font-bold text-white mt-8 mb-4 pb-2 border-b border-gray-800;
+  }
+
+  .prose-linalg p {
+    @apply text-gray-300 leading-relaxed;
+  }
+
+  .prose-linalg ul {
+    @apply list-disc list-inside space-y-1 text-gray-300;
+  }
+
+  .prose-linalg ol {
+    @apply list-decimal list-inside space-y-1 text-gray-300;
+  }
+
+  .prose-linalg strong {
+    @apply text-white font-semibold;
+  }
+
+  .prose-linalg em {
+    @apply text-gray-200 italic;
+  }
+}
+
+/* ── KaTeX tweaks ── */
+.katex {
+  font-size: 1em !important;
+}
+
+.katex-display {
+  margin: 0.5em 0 !important;
+  overflow-x: auto;
+}
+
+/* ── Range input styling ── */
+input[type="range"] {
+  height: 4px;
+  border-radius: 2px;
+  background: #374151;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #60a5fa;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #60a5fa;
+  cursor: pointer;
+  border: none;
+}

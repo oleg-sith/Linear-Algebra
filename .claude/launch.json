@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "linear-algebra-dev",
+      "runtimeExecutable": "/Users/vasilymogilin/.nvm/versions/node/v24.15.0/bin/node",
+      "runtimeArgs": ["/Users/vasilymogilin/Desktop/linear-algebra/node_modules/.bin/next", "dev", "--port", "3001"],
+      "port": 3001
+    }
+  ]
+}
